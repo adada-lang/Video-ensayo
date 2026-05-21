@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Video Essay</title>
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&family=Rubik:wght@500&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+
+      background:black;
+
+      width:100vw;
+
+      min-height:100vh;
+
+      overflow-x:hidden;
+
+      display:flex;
+      justify-content:center;
+    }
+
+    .contenedor{
+
+      width:100%;
+
+      min-height:100vh;
+
+      padding:50px 30px 80px 30px;
+
+      display:flex;
+      flex-direction:column;
+
+      align-items:center;
+
+      gap:70px;
+    }
+
+    h1{
+
+      color:white;
+
+      font-size:2rem;
+
+      font-weight:500;
+
+      text-align:center;
+
+      line-height:1.1;
+
+      width:100%;
+
+      height:60px;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      overflow:hidden;
+    }
+
+    /* Texto animado */
+
+    .texto{
+
+      position:relative;
+
+      display:inline-block;
+
+      width:1000px;
+
+      height:50px;
+    }
+
+    .texto span{
+
+      position:absolute;
+
+      inset:0;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      transition:opacity 0.8s ease;
+
+      white-space:nowrap;
+    }
+
+    .fuente1{
+
+      font-family:'Space Grotesk', sans-serif;
+
+      opacity:1;
+
+      animation:cambio1 6s infinite;
+    }
+
+    .fuente2{
+
+      font-family:'Rubik', sans-serif;
+
+      opacity:0;
+
+      animation:cambio2 6s infinite;
+    }
+
+    @keyframes cambio1{
+
+      0%{opacity:1;}
+      45%{opacity:1;}
+      50%{opacity:0;}
+      95%{opacity:0;}
+      100%{opacity:1;}
+    }
+
+    @keyframes cambio2{
+
+      0%{opacity:0;}
+      45%{opacity:0;}
+      50%{opacity:1;}
+      95%{opacity:1;}
+      100%{opacity:0;}
+    }
+
+    /* Video */
+
+    video{
+
+      width:88vw;
+
+      height:65vh;
+
+      object-fit:contain;
+
+      background:black;
+
+      border-radius:14px;
+
+      border:1px solid rgba(255,255,255,0.08);
+
+      box-shadow:
+      0 0 40px rgba(255,255,255,0.06);
+    }
+
+    /* Imagen */
+
+    .imagen-box{
+
+      width:88vw;
+
+      display:flex;
+      justify-content:center;
+    }
+
+    .imagen-box img{
+
+      width:100%;
+
+      max-width:900px;
+
+      max-height:650px;
+
+      object-fit:contain;
+
+      border-radius:14px;
+
+      border:1px solid rgba(255,255,255,0.08);
+
+      box-shadow:
+      0 0 30px rgba(255,255,255,0.05);
+    }
+
+    /* PDF */
+
+    .pdf-box{
+
+      width:88vw;
+
+      display:flex;
+      flex-direction:column;
+
+      gap:25px;
+    }
+
+    h2{
+
+      color:white;
+
+      font-family:'Space Grotesk', sans-serif;
+
+      font-size:1rem;
+
+      letter-spacing:4px;
+
+      font-weight:500;
+
+      padding-left:5px;
+    }
+
+    iframe{
+
+      width:100%;
+
+      height:700px;
+
+      border:none;
+
+      border-radius:14px;
+
+      background:white;
+
+      box-shadow:
+      0 0 30px rgba(255,255,255,0.05);
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="contenedor">
+
+    <h1>
+
+      <div class="texto">
+
+        <span class="fuente1">
+          ACOSO SEXUAL Y DE GÉNERO EN EL COLEGIO DE SAN NICOLÁS
+        </span>
+
+        <span class="fuente2">
+          NO ESTÁS SOLX
+        </span>
+
+      </div>
+
+    </h1>
+
+    <!-- Video -->
+
+    <video controls>
+
+      <source src="video.mp4" type="video/mp4">
+
+    </video>
+
+    <!-- Imagen -->
+
+    <div class="imagen-box">
+
+      <img src="foto.png">
+
+    </div>
+
+    <!-- PDF -->
+
+    <div class="pdf-box">
+
+      <h2>
+        INVESTIGACIÓN COMPLETA
+      </h2>
+
+      <iframe src="vio.pdf"></iframe>
+
+    </div>
+
+  </div>
+
+</body>
+
+</html>
